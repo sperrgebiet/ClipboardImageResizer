@@ -78,7 +78,7 @@ namespace ClipboardImageResizer
     <text key="group.targetSize">Target Size</text>
     <text key="label.width">Width</text>
     <text key="label.height">Height</text>
-    <text key="label.anchor">Anchor (Keep aspect ratio)</text>
+    <text key="label.anchor">Keep aspect ratio</text>
     <text key="label.sizeRelation">Size relation (W / H):</text>
     <text key="button.copyResized">Copy Resized Image to Clipboard</text>
     <text key="current.noImage">Current: no image loaded (Ratio: -)</text>
@@ -103,7 +103,7 @@ namespace ClipboardImageResizer
     <text key="group.targetSize">Zielgröße</text>
     <text key="label.width">Breite</text>
     <text key="label.height">Höhe</text>
-    <text key="label.anchor">Anchor (Seitenverhältnis beibehalten)</text>
+    <text key="label.anchor">Seitenverhältnis beibehalten</text>
     <text key="label.sizeRelation">Seitenverhältnis (B / H):</text>
     <text key="button.copyResized">Skaliertes Bild in Zwischenablage kopieren</text>
     <text key="current.noImage">Aktuell: kein Bild geladen (Verhältnis: -)</text>
