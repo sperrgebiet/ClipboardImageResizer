@@ -87,9 +87,9 @@ namespace ClipboardImageResizer
     <text key="title.error">Error</text>
     <text key="title.success">Success</text>
     <text key="help.title">Help</text>
-    <text key="help.url">https://www.github.com/blah</text>
-    <text key="help.text">For more information checkout the repo at: https://www.github.com/blah</text>
-    <text key="help.copyright">Copyright © ClipboardImageResizer</text>
+    <text key="help.url">https://github.com/sperrgebiet/ClipboardImageResizer</text>
+    <text key="help.text">For more information checkout the repo at: https://github.com/sperrgebiet/ClipboardImageResizer</text>
+    <text key="help.copyright">Copyright (c) 2026 Hans Moser (LoMoX GmbH)</text>
     <text key="msg.clipboard.noImage">There is no image in the clipboard.</text>
     <text key="msg.clipboard.loadError">The image could not be loaded.</text>
     <text key="msg.clipboard.readException">Error while reading clipboard: {0}</text>
@@ -112,9 +112,9 @@ namespace ClipboardImageResizer
     <text key="title.error">Fehler</text>
     <text key="title.success">Erfolg</text>
     <text key="help.title">Hilfe</text>
-    <text key="help.url">https://www.github.com/blah</text>
-    <text key="help.text">Für weitere Informationen besuche das Repo unter: https://www.github.com/blah</text>
-    <text key="help.copyright">Copyright © ClipboardImageResizer</text>
+    <text key="help.url">https://github.com/sperrgebiet/ClipboardImageResizer</text>
+    <text key="help.text">Für weitere Informationen besuche das Repo unter: https://github.com/sperrgebiet/ClipboardImageResizer</text>
+    <text key="help.copyright">Copyright (c) 2026 Hans Moser (LoMoX GmbH)</text>
     <text key="msg.clipboard.noImage">In der Zwischenablage ist kein Bild.</text>
     <text key="msg.clipboard.loadError">Das Bild konnte nicht geladen werden.</text>
     <text key="msg.clipboard.readException">Fehler beim Lesen der Zwischenablage: {0}</text>
